@@ -3,52 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Patrick Wahome | Portfolio & CV</title>
+    <title>Patrick Wahome | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Patrick Wahome</h1>
-        <p>Automotive Engineering | Python Developer | Adaptable Problem Solver</p>
+    <header class="hero">
+        <div class="container">
+            <h1>Patrick Wahome</h1>
+            <h2>Automotive Engineer & Quantitative Software Developer</h2>
+            <p class="location">Meru, Kenya</p>
+            <div class="hero-actions">
+                <a href="resume.pdf" target="_blank" class="btn btn-primary">Download CV</a>
+                <a href="mailto:patrickwahome110@gmail.com" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
     </header>
 
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I am an adaptable, fast-learning professional currently pursuing a Diploma in Automotive Engineering at The Meru National Polytechnic. Alongside my hands-on mechanical training, I independently develop Python applications and algorithmic trading scripts. I pride myself on strong computer literacy, organizational skills, and a customer-focused mindset, making me ready to tackle new challenges in diverse work environments.</p>
-            <a href="link-to-your-cv.pdf" target="_blank" class="button">Download Full CV (PDF)</a>
+        <section id="about" class="container section">
+            <h3 class="section-title">About Me</h3>
+            <p>I am a technically driven developer and engineer who bridges the gap between digital automation and physical mechanical systems. Currently pursuing my Diploma in Automotive Engineering, I combine a deep understanding of fluid mechanics, thermodynamics, and vehicle diagnostics with advanced programming skills. My software focus is in algorithmic trading, where I build robust Python-based market scanners and quantitative formulas to navigate complex financial data.</p>
         </section>
 
-        <section id="skills">
-            <h2>Core Skills</h2>
-            <ul>
-                <li><strong>Technical:</strong> Python (v3.12), MetaTrader 5, Algorithmic Scripts, Computer Literacy</li>
-                <li><strong>Engineering:</strong> Automotive Diagnostics, Electronic Control Units</li>
-                <li><strong>Professional:</strong> Customer Service, Organization, Fast Learner</li>
-            </ul>
+        <section id="skills" class="bg-light section">
+            <div class="container">
+                <h3 class="section-title">Core Competencies</h3>
+                <div class="grid">
+                    <div class="card">
+                        <h4>Software & Algorithmic Trading</h4>
+                        <ul>
+                            <li><strong>Languages & Tools:</strong> Python 3.12, MQL5, VS Code, Git</li>
+                            <li><strong>Libraries:</strong> Matplotlib, Seaborn, PyInstaller, MetaTrader5</li>
+                            <li><strong>Platforms:</strong> Binance, Deriv, WorldQuant BRAIN</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Mechanical & Automotive Engineering</h4>
+                        <ul>
+                            <li><strong>Theory:</strong> Fluid Mechanics, Thermodynamics, Strength of Materials</li>
+                            <li><strong>Diagnostics:</strong> Electronic Control Units (ECU), Fuel Injection Systems</li>
+                            <li><strong>Hardware:</strong> Circuit board troubleshooting, sensor calibration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section id="projects">
-            <h2>Featured Projects</h2>
-            <ul>
-                <li>
-                    <strong>Order Block Scanner:</strong> A standalone executable bridging Python and MT5 for market analysis. 
-                </li>
-                <li>
-                    <strong>Quantitative Finance Models:</strong> Alpha formulas developed for algorithmic trading platforms.
-                </li>
-            </ul>
+        <section id="projects" class="container section">
+            <h3 class="section-title">Featured Projects</h3>
+            <div class="grid">
+                <div class="project-card">
+                    <h4>Python-to-MT5 Order Block Scanner</h4>
+                    <p>Developed and successfully compiled a standalone executable utilizing PyInstaller to bridge Python with the MetaTrader 5 terminal. The tool automates the identification of market order blocks, optimizing algorithmic trading execution and reducing manual chart analysis time.</p>
+                </div>
+                <div class="project-card">
+                    <h4>Quantitative Finance Alpha Models</h4>
+                    <p>Designed and simulated complex mathematical formulas for the WorldQuant BRAIN platform. Conducted rigorous backtesting to extract market signal data, contributing to my progress in the Quantitative Finance Starter Level Certificate.</p>
+                </div>
+                <div class="project-card">
+                    <h4>Automotive Diagnostics & Circuit Analysis</h4>
+                    <p>Analyzed operational logic for modern EFI and diesel fuel systems. Conducted component-level troubleshooting, including capacitor diagnostics on automotive circuit boards, ensuring the reliability of electronic control systems.</p>
+                </div>
+            </div>
         </section>
 
-        <section id="references">
-            <h2>References</h2>
-            <p><strong>Kelvin Lukale</strong> - Tairol Shop and Selling</p>
-            <p><em>(Contact details available upon request)</em></p>
+        <section id="education" class="bg-light section">
+            <div class="container">
+                <h3 class="section-title">Education</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h4>Diploma in Automotive Engineering</h4>
+                        <p><strong>Meru National Polytechnic</strong> | Expected 2026</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Kenya Certificate of Secondary Education</h4>
+                        <p><strong>Ananda Marga High School</strong> | Graduated 2022</p>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>Contact: patrickwahome110@gmail.com | <a href="https://github.com/digital985">GitHub</a></p>
+        <div class="container footer-content">
+            <p>&copy; 2026 Patrick Wahome. All rights reserved.</p>
+            <p><a href="https://github.com/digital985" target="_blank">GitHub Profile</a></p>
+        </div>
     </footer>
 </body>
 </html>
